@@ -1,3 +1,2 @@
-Gracmd
+[Filterscript](https://github.com/Graefal/Gracmd/wiki/Filterscript))
 
-Filterscript support
