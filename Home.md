@@ -1,2 +1,2 @@
-[Filterscript](https://github.com/Graefal/Gracmd/wiki/Filterscript))
+[Filterscript](https://github.com/Graefal/Gracmd/wiki/Filterscript)
 
