@@ -1,1 +1,1 @@
-Jika anda memiliki sebuah nama command yang sama dalam filterscript dan gamemode, secara otomatis peringatan akan muncul dalam konsol, dan jika dilakukan pemanggilan maka command tersebut tidak akan terpanggil baik didalam filterscript maupun gamemode.
+Command on filterscript will be called first before gamemode.
